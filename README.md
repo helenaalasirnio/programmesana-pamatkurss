@@ -21,3 +21,22 @@ parasts teksts ir vieta kur nevar kodēt untt. un .md ir teksta vieta, kur var k
 1. a ir str (teksts, jo ir pēdiņas)
 2. b ir int (vesels skaitlis)
 3. c ir float (daļskaitlis ar punktu)
+
+# Lielais skaitļu duelis
+
+## Par projektu
+Šī ir Python spēle, kas aprēķina varoņa punktus duelī.
+
+## Kā palaist
+1. Atver Visual Studio Code.
+2. Atver failu 26.py.
+3. Terminālī ieraksti python 26.py.
+
+## Formula
+Punkti = (spēks ** 2) * veiksme + vārda garums
+
+## Darba vide
+Python un Visual Studio Code.
+
+## Uzlabojumi
+Sakārtoju kodu, pievienoju komentārus un izveidoju saprotamu rezultāta izvadi.
